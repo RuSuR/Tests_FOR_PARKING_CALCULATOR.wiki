@@ -18,7 +18,7 @@ and to define the implemented quality regarding the requirements.
 <Define a scope for the testing described in this test plan.  
 The scope should indicate what is being tested, is testing for a complete system or segment of a system. >
 
-The Parking Calculator is already available for public use on the website of the Gerald R. Ford International Airport. The link to be accessed is : <a href="http://www.grr.org/ParkCalc.php">http://www.grr.org/ParkCalc.php</a>
+The Parking Calculator is already available for public use on the website of the Gerald R. Ford International Airport.
 
 ### Testing Assumptions/ Constraints/ Risks
 <This section identifies internal or external items or activities that could adversely impact the testing effort. >
