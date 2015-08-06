@@ -26,16 +26,6 @@ The Parking Calculator is already available for public use on the website of the
 <strong>AC1 :</strong> The feature will be available only via the WEB site of Gerald R.Ford International Airport (<a href="http://www.grr.org/ParkCalc.php">http://www.grr.org/ParkCalc.php</a>).<br></br>
 <strong>AC2 :</strong> The calculations from the parking calculator may vary from the original price for the parking service, depending from the exact time of departure and arrival. This will be clearly stated with introduction of the feature.
 
-### Assumptions
-<List the assumptions made while developing the test plan.  
-The assumptions identify external or internal items or activities that must remain true for the testing effort to be successful.  The assumptions if they turn false can impact testing schedules, testing content or create issues.  
-For example, testing data will be available on a planned date. >
-
-### Constraints
-<List the external or internal items or activities that could constrain testing effort. 
-For example, the testing environment is only available from date1 to date2.
-A constraint can become an issue when testing activity cannot occur within the constraint. >
-
 ### Risks
 <Identify risks items or activities associated to testing that could impact the testing schedule, budget, content or quality.  
 A risk is a potential danger, peril or hazard that could prevent testing activities from being completed effectively. >
@@ -48,18 +38,45 @@ Identify each test objective using a Test Objective ID and tie the ID to a Test 
 ### Resource Requirements
 <This section identifies the staffing and hardware / software resources 
 required by this plan for the testing effort to be successful. >
+The testing will be performed from the users stand point and for that purposes only 
 
 ### Staff Requirements
 <Provide sufficient information to identify the staffing and skills 
 required to perform the indicated testing and assign each staff member to a team, if appropriate.  
 Provide staffing for each type of test activity requiring support. >
 <The Resource table identifies the staffing, skills and responsibilities required to support this test plan. >
-
-Resource	    	        Skills              Required	            Training Needs	            Responsibilities
-Krasimir Boev
-Ralitsa Buyuklieva
-Petyr Ignatov    
-Petya Slavcheva
+ <table style="width:100%">
+  <tr>
+    <td>Resource</td>
+    <td>Skills Required</td>
+    <td>Training Needs</td>
+    <td>Responsibilities</td>
+  </tr>
+  <tr>
+    <td>Krasimir Boev</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Ralitsa Buyuklieva</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Petyr Ignatov</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Petya Slavcheva</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
 
 ### Hardware Requirements
 <List the hardware (specially configured PC, servers, etc) required to perform testing defined in the test plan.  
@@ -84,9 +101,32 @@ usability, migration, conversion, online, communications, regression or stress. 
 <Identify the projected start and stop dates for each planned test.  
 List the test in chronological order and include the exit (success criteria) required for each test.  
 For example: >
-
-Phase: Test Type	          Projected Start Date	    Projected End Date              Exit (Success) Criteria
-
+<table style="width:100%">
+  <tr>
+    <td>Phase: Test Type</td>
+    <td>Projected Start Date</td>
+    <td>Projected End Date</td>
+    <td>Exit (Success) Criteria</td>
+  </tr>
+  <tr>
+    <td>1. </td>
+    <td>23 Jul 2015</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>2. </td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>3.</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
 
 ### Test Deliverables
 <Provide a list of planned deliverables expected from the testing activities.  
