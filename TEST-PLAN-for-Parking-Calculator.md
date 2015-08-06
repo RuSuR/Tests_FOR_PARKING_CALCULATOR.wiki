@@ -5,21 +5,26 @@
 </div>
 
 
-### Project Description
+###Project Description
 <Provide a short description of the purpose of the project. 
 This can be copied from section 1.0 of the Project Statement of Work. >
 
-The purpose of the document is to collect, analyze, 
-and define the business requirements for a software calculator for parking rates. 
-Parking calculator feature is required to improve the convenience 
+The software calculator for calculating the parking rates is required to improve the convenience
 of (Gerald R. Ford International Airport) travelers to estimate parking costs.
+The purpose of the document is to analyze the business requirements to test and to examine the software,
+and to define the implemented quality regarding the requirements.
 
 ### Testing Scope
 <Define a scope for the testing described in this test plan.  
 The scope should indicate what is being tested, is testing for a complete system or segment of a system. >
 
+The Parking Calculator is already available for public use on the website of the Gerald R. Ford International Airport. The link to be accessed is : <a href="http://www.grr.org/ParkCalc.php">http://www.grr.org/ParkCalc.php</a>
+
 ### Testing Assumptions/ Constraints/ Risks
 <This section identifies internal or external items or activities that could adversely impact the testing effort. >
+
+<strong>AC1 :</strong> The feature will be available only via the WEB site of Gerald R.Ford International Airport (<a href="http://www.grr.org/ParkCalc.php">http://www.grr.org/ParkCalc.php</a>).<br></br>
+<strong>AC2 :</strong> The calculations from the parking calculator may vary from the original price for the parking service, depending from the exact time of departure and arrival. This will be clearly stated with introduction of the feature.
 
 ### Assumptions
 <List the assumptions made while developing the test plan.  
