@@ -58,7 +58,8 @@ required to perform the indicated testing and assign each staff member to a team
 Provide staffing for each type of test activity requiring support. >
 <The Resource table identifies the staffing, skills and responsibilities required to support this test plan. >
 The following Resource table identifies the staffing, skills and responsibilities required to support this test plan.
- <table style="width:100%">
+<div align="center"> 
+<table style="width:100%">
   <tr>
     <td>Resource</td>
     <td>Skills Required</td>
@@ -90,6 +91,7 @@ The following Resource table identifies the staffing, skills and responsibilitie
     <td></td>
   </tr>
 </table>
+</div>
 
 ### Hardware Requirements
 <List the hardware (specially configured PC, servers, etc) required to perform testing defined in the test plan.  
@@ -121,6 +123,7 @@ usability, migration, conversion, online, communications, regression or stress. 
 <Identify the projected start and stop dates for each planned test.  
 List the test in chronological order and include the exit (success criteria) required for each test.  
 For example: >
+<div align="center">
 <table style="width:100%">
   <tr>
     <td>Phase</td>
@@ -153,6 +156,7 @@ For example: >
     <td>Summarize.</td>
   </tr>
 </table>
+</div>
 
 ### Test Deliverables
 <Provide a list of planned deliverables expected from the testing activities.  
@@ -171,6 +175,8 @@ and the knowledge needed to install / use the tools. >
 1. <a href="https://download.mozilla.org/?product=firefox-stub">FireFox v34.0 (or above)</a> - highly popular free web browser that more than 500 million people worldwide are using to surf and interact with the Internet. Firefox is available for Linux, Mac, Windows, handheld devices, and in more than 70 different languages.
 2. <a href="http://release.seleniumhq.org/selenium-ide/2.9.0/selenium-ide-2.9.0.xpi">Selenium IDE v2.90</a> -  is a fully-featured Integrated Development Environment (IDE) that installs as a plugin in Mozilla Firefox and enables developers to test their web applications through Selenium. With the Selenium IDE, you can record user interactions with the web browser and play them back to test for errors.
 3. <a href="https://addons.mozilla.org/firefox/addon/firebug/">Firebug v2.0.7</a> - Firebug integrates with Firefox to put a wealth of web development tools at your fingertips while you browse. You can edit, debug, and monitor CSS, HTML, and JavaScript live in any web page.
+4. <a href="https://github.com/"> GitHub</a> - a Web-based Git repository hosting service, which offers all of the distributed revision control and source code management (SCM) functionality of Git as well as adding its own features.  
+5. For bug tracking we will use GitHub Issues - a great way to keep track of tasks, enhancements, and bugs for your projects. They're kind of like email—except they can be shared and discussed with the rest of your team. Most software projects have a bug tracker of some kind. GitHub's tracker is called Issues, and has its own section in every repository.
 
 ### Testing Approaches
 <Define the procedures used in the testing process.  
