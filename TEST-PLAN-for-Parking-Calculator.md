@@ -110,14 +110,55 @@ For the test automation development process is required :
 1. <a href="http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html">JAVA SE Development Kit 8</a> - Java SE (formerly J2SE) is the basic Java environment. In Java SE, you make all the "standards" programs with Java.
 2. <a href="https://download.jetbrains.com/idea/ideaIC-14.1.4.exe">IntelliJ IDEA Community Edition 14.1.4</a> -  a Java integrated development environment (IDE) for developing computer software.
 
-### Testing Approach
-<This section provides a description of the general approach used to test the project deliverables. >
-
 ### Test to Execute
 <Identify the phases and types of testing covered by the test plan.  
 Include a description of each test phase or type.  The testing can include any or all of the following:  
 Unit, SIT, User Acceptance, and Production Verification, performance, 
 usability, migration, conversion, online, communications, regression or stress. >
+
+<div align="center"> 
+<table style="width:100%">
+  <tr>
+    <td>ID</td>
+    <td>DESCRIPTION</td>
+  </tr>
+  <tr>
+    <td>PC_1</td>
+    <td>[FR1_5] Verify that the system always introduce the following message : <i>‘Please do not use military time increments in the calculator. Doing so will result in inaccurate estimates.’</i></td>
+  </tr>
+   <tr>
+    <td>PC_2</td>
+    <td>[BR_4] Verify that the parking cost is calculated only for current or future date.</td>
+  </tr>  <tr>
+    <td>?</td>
+    <td></td>
+  </tr>  <tr>
+    <td>?</td>
+    <td></td>
+  </tr>  <tr>
+    <td>?</td>
+    <td></td>
+  </tr>  <tr>
+    <td>?</td>
+    <td></td>
+  </tr>  <tr>
+    <td>?</td>
+    <td></td>
+  </tr>  <tr>
+    <td>?</td>
+    <td></td>
+  </tr>  <tr>
+    <td>?</td>
+    <td></td>
+  </tr>  <tr>
+    <td>?</td>
+    <td></td>
+  </tr>  <tr>
+    <td>?</td>
+    <td></td>
+  </tr>
+</table>
+</div>
 
 ### Testing Schedule
 <Identify the projected start and stop dates for each planned test.  
@@ -190,6 +231,8 @@ appropriate data is used, and results are appropriately captured and stored. >
 <Identify the project libraries (programs, tools, data etc) used in the testing process; 
 include the location and path for accessing the libraries. >
 
+No additional Libraries will be used for the Testing Purposes.
+
 ### Test Data Requirements
 <Identify at a high level the sources, types of test data needed and how the test data will be gathered.  
 Indicate if the test data is manually generated, shared with other test groups or a production data extract.  
@@ -212,3 +255,4 @@ Information can be presented in the form of a table containing test type and the
 where the testing will be performed.  
 Provide information about specific requirements needed in the environment to execute the tests. >
 
+Parking Calculator is Web application that is live and the only requirement regarding the testing activities is Internet connection.
